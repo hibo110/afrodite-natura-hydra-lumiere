@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hydra-Lumière Sérum Réparateur Nuit – Cosmesi Botanica Italiana di Afrodite Natura. Siero notte rigenerante con Idrossitirosolo da foglie d'olivo.">
+    <meta name="keywords" content="sérum nuit, siero notte, Afrodite Natura, Hydra-Lumière, cosmesi italiana, skincare lusso, idrossitirosolo, Puglia">
+    <meta name="author" content="Afrodite Natura">
+    <meta property="og:title" content="Hydra-Lumière – Sérum Réparateur Nuit | Afrodite Natura">
+    <meta property="og:description" content="Il segreto della luminosità notturna. Sérum rigenerante con bioattivi pugliesi.">
+    <meta property="og:image" content="./images/hydra-lumiere-serum.jpg">
+    <meta property="og:type" content="website">
+    <title>Hydra-Lumière – Sérum Réparateur Nuit | Afrodite Natura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-gold: #C9A962;
+            --color-gold-light: #E8D5A3;
+            --color-cream: #FAF8F5;
+            --color-ivory: #F5F3EF;
+            --color-charcoal: #2C2C2C;
+            --color-graphite: #4A4A4A;
+            --color-olive: #6B7B5E;
+            --color-sage: #A8B5A0;
+            --color-white: #FFFFFF;
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'Montserrat', sans-serif;
+            --transition-smooth: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+            --shadow-soft: 0 4px 20px rgba(0,0,0,0.08);
+            --shadow-gold: 0 4px 30px rgba(201,169,98,0.2);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--font-body); font-weight: 300; color: var(--color-charcoal); background-color: var(--color-cream); line-height: 1.7; }
+        h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 400; letter-spacing: 0.02em; }
+        h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.1; }
+        h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.2; }
+        h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
+        .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1.5rem 4%; display: flex; justify-content: space-between; align-items: center; background: rgba(250,248,245,0.98); backdrop-filter: blur(10px); box-shadow: var(--shadow-soft); }
+        .logo { font-family: var(--font-display); font-size: 1.6rem; font-weight: 500; color: var(--color-charcoal); text-decoration: none; letter-spacing: 0.1em; display: flex; align-items: center; gap: 0.8rem; }
+        .logo img { height: 50px; width: auto; }
+        .logo span { color: var(--color-gold); }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+        .nav-links a { font-size: 0.85rem; font-weight: 400; color: var(--color-graphite); text-decoration: none; letter-spacing: 0.08em; text-transform: uppercase; transition: var(--transition-smooth); }
+        .nav-links a:hover { color: var(--color-gold); }
+        .hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 6% 80px; position: relative; background: linear-gradient(135deg, var(--color-cream) 0%, var(--color-ivory) 50%, #e8e4dc 100%); }
+        .hero-content { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; max-width: 1400px; margin: 0 auto; width: 100%; }
+        .hero-text { animation: fadeInUp 1s ease-out; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .hero-subtitle { font-size: 0.85rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-gold); margin-bottom: 1.5rem; }
+        .hero h1 em { font-style: italic; color: var(--color-olive); }
+        .hero-description { font-size: 1.1rem; color: var(--color-graphite); margin: 1.5rem 0 2.5rem; max-width: 480px; }
+        .hero-cta { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+        .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 1rem 2rem; font-family: var(--font-body); font-size: 0.85rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; transition: var(--transition-smooth); cursor: pointer; }
+        .btn-primary { background: var(--color-charcoal); color: var(--color-white); border: 2px solid var(--color-charcoal); }
+        .btn-primary:hover { background: var(--color-gold); border-color: var(--color-gold); box-shadow: var(--shadow-gold); }
+        .btn-secondary { background: transparent; color: var(--color-charcoal); border: 2px solid var(--color-charcoal); }
+        .btn-secondary:hover { background: var(--color-charcoal); color: var(--color-white); }
+        .hero-image { position: relative; text-align: center; animation: fadeInUp 1s ease-out 0.3s both; }
+        .hero-image img { width: 100%; max-width: 450px; height: auto; border-radius: 20px; box-shadow: 0 30px 60px rgba(0,0,0,0.2); }
+        .hero-badge { position: absolute; top: 5%; right: 0%; background: var(--color-gold); color: var(--color-white); padding: 1rem; border-radius: 50%; width: 90px; height: 90px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-family: var(--font-display); box-shadow: var(--shadow-gold); animation: float 3s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        .hero-badge .number { font-size: 1.6rem; font-weight: 600; line-height: 1; }
+        .hero-badge .label { font-size: 0.65rem; text-transform: uppercase; }
+        .compliance-banner { background: var(--color-charcoal); color: var(--color-cream); padding: 1rem 4%; }
+        .compliance-badges { display: flex; justify-content: center; align-items: center; gap: 2rem; flex-wrap: wrap; }
+        .compliance-badge { display: flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; }
+        .compliance-badge .icon { color: var(--color-gold); }
+        .section { padding: 100px 6%; }
+        .section-white { background: var(--color-white); }
+        .section-ivory { background: var(--color-ivory); }
+        .section-olive { background: var(--color-olive); color: var(--color-cream); }
+        .section-dark { background: var(--color-charcoal); color: var(--color-cream); }
+        .section-header { text-align: center; max-width: 700px; margin: 0 auto 4rem; }
+        .section-label { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-gold); margin-bottom: 1rem; }
+        .section-header p { color: var(--color-graphite); margin-top: 1rem; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+        .product-card { background: var(--color-ivory); padding: 2.5rem 2rem; text-align: center; transition: var(--transition-smooth); position: relative; overflow: hidden; }
+        .product-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--color-olive), var(--color-sage)); transform: scaleX(0); transition: var(--transition-smooth); }
+        .product-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .product-card:hover::before { transform: scaleX(1); }
+        .card-icon { width: 60px; height: 60px; margin: 0 auto 1.5rem; background: linear-gradient(135deg, var(--color-olive), var(--color-sage)); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; }
+        .product-card h3 { margin-bottom: 1rem; }
+        .product-card p { font-size: 0.95rem; color: var(--color-graphite); }
+        .gallery-section { padding: 80px 6%; background: var(--color-white); }
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; max-width: 1200px; margin: 0 auto; }
+        .gallery-item { overflow: hidden; border-radius: 10px; }
+        .gallery-item img { width: 100%; height: 300px; object-fit: cover; transition: var(--transition-smooth); }
+        .gallery-item:hover img { transform: scale(1.05); }
+        .gallery-item.large { grid-column: span 2; }
+        .gallery-item.large img { height: 400px; }
+        .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 2rem; max-width: 900px; margin: 0 auto; }
+        .metric-card { text-align: center; padding: 2rem; }
+        .metric-value { font-family: var(--font-display); font-size: 3.5rem; font-weight: 300; color: var(--color-gold); line-height: 1; }
+        .metric-label { font-size: 0.9rem; color: var(--color-graphite); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 0.5rem; }
+        .metric-sublabel { font-size: 0.75rem; color: var(--color-olive); margin-top: 0.3rem; }
+        .tabs-container { max-width: 1000px; margin: 0 auto; }
+        .tabs-nav { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 3rem; border-bottom: 1px solid rgba(0,0,0,0.1); padding-bottom: 1rem; }
+        .tab-btn { padding: 0.8rem 1.5rem; font-family: var(--font-body); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; background: transparent; border: none; color: var(--color-graphite); cursor: pointer; position: relative; transition: var(--transition-smooth); }
+        .tab-btn::after { content: ''; position: absolute; bottom: -1rem; left: 0; width: 100%; height: 2px; background: var(--color-gold); transform: scaleX(0); transition: var(--transition-smooth); }
+        .tab-btn:hover, .tab-btn.active { color: var(--color-gold); }
+        .tab-btn.active::after { transform: scaleX(1); }
+        .tab-content { display: none; animation: fadeIn 0.5s ease; }
+        .tab-content.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .doc-list { display: grid; gap: 1rem; }
+        .doc-item { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 2rem; background: var(--color-ivory); transition: var(--transition-smooth); flex-wrap: wrap; gap: 1rem; }
+        .doc-item:hover { background: var(--color-cream); transform: translateX(5px); }
+        .doc-info { display: flex; align-items: center; gap: 1rem; }
+        .doc-icon { width: 45px; height: 45px; background: var(--color-olive); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--color-white); font-size: 1.2rem; flex-shrink: 0; }
+        .doc-details h4 { font-family: var(--font-body); font-size: 0.95rem; font-weight: 500; margin-bottom: 0.3rem; }
+        .doc-details span { font-size: 0.8rem; color: var(--color-graphite); }
+        .doc-badge { display: inline-block; padding: 0.2rem 0.6rem; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; border-radius: 3px; margin-left: 0.5rem; }
+        .badge-critical { background: #FEE2E2; color: #DC2626; }
+        .badge-rev1 { background: #DCFCE7; color: #16A34A; }
+        .doc-link { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1rem; font-size: 0.75rem; font-weight: 500; text-transform: uppercase; color: var(--color-charcoal); text-decoration: none; border: 1px solid var(--color-charcoal); transition: var(--transition-smooth); }
+        .doc-link:hover { background: var(--color-charcoal); color: var(--color-white); }
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-item { margin-bottom: 1rem; background: var(--color-white); overflow: hidden; }
+        .faq-question { width: 100%; padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; font-family: var(--font-body); font-size: 1rem; font-weight: 500; text-align: left; background: transparent; border: none; cursor: pointer; }
+        .faq-question:hover { background: var(--color-ivory); }
+        .faq-icon { font-size: 1.5rem; color: var(--color-gold); transition: var(--transition-smooth); }
+        .faq-item.active .faq-icon { transform: rotate(45deg); }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
+        .faq-answer-content { padding: 0 2rem 1.5rem; color: var(--color-graphite); }
+        .faq-item.active .faq-answer { max-height: 300px; }
+        .download-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; max-width: 1000px; margin: 3rem auto 0; }
+        .download-card { background: rgba(255,255,255,0.05); padding: 2rem; border: 1px solid rgba(255,255,255,0.1); transition: var(--transition-smooth); }
+        .download-card:hover { background: rgba(255,255,255,0.1); border-color: var(--color-gold); }
+        .download-card h4 { font-family: var(--font-body); font-size: 0.9rem; font-weight: 500; margin-bottom: 0.5rem; }
+        .download-card p { font-size: 0.8rem; color: rgba(255,255,255,0.7); margin-bottom: 1rem; }
+        .download-card .btn { width: 100%; justify-content: center; padding: 0.8rem; font-size: 0.75rem; background: var(--color-gold); border-color: var(--color-gold); color: var(--color-charcoal); }
+        .footer { padding: 60px 6% 30px; background: #1a1a1a; color: var(--color-cream); }
+        .footer-content { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; max-width: 1200px; margin: 0 auto 3rem; }
+        .footer-brand p { font-size: 0.9rem; color: rgba(255,255,255,0.6); margin: 1rem 0; }
+        .footer-brand img { height: 60px; margin-bottom: 1rem; }
+        .footer-social { display: flex; gap: 1rem; }
+        .footer-social a { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.1); color: var(--color-cream); text-decoration: none; transition: var(--transition-smooth); }
+        .footer-social a:hover { background: var(--color-gold); color: var(--color-charcoal); }
+        .footer-column h4 { font-family: var(--font-body); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.5rem; }
+        .footer-column ul { list-style: none; }
+        .footer-column li { margin-bottom: 0.8rem; }
+        .footer-column a { font-size: 0.9rem; color: rgba(255,255,255,0.6); text-decoration: none; transition: var(--transition-smooth); }
+        .footer-column a:hover { color: var(--color-gold); }
+        .footer-bottom { padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .footer-bottom p { font-size: 0.8rem; color: rgba(255,255,255,0.5); }
+        .partner-logos { display: flex; align-items: center; gap: 2rem; margin-top: 2rem; }
+        .partner-logos img { height: 40px; opacity: 0.7; transition: var(--transition-smooth); }
+        .partner-logos img:hover { opacity: 1; }
+        @media (max-width: 1024px) {
+            .hero-content { grid-template-columns: 1fr; text-align: center; }
+            .hero-text { order: 2; }
+            .hero-image { order: 1; }
+            .hero-description { margin-left: auto; margin-right: auto; }
+            .hero-cta { justify-content: center; }
+            .gallery-grid { grid-template-columns: 1fr 1fr; }
+            .gallery-item.large { grid-column: span 1; }
+            .footer-content { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .gallery-grid { grid-template-columns: 1fr; }
+            .doc-item { flex-direction: column; text-align: center; }
+            .doc-info { flex-direction: column; }
+            .footer-content { grid-template-columns: 1fr; text-align: center; }
+            .footer-social { justify-content: center; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+            .partner-logos { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <img src="./images/logo-afrodite-natura.jpg" alt="Afrodite Natura Logo">
+        </a>
+        <ul class="nav-links">
+            <li><a href="#product">Prodotto</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#clinical">Efficacia</a></li>
+            <li><a href="#documentation">Documentazione</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#download">Download</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-subtitle">Sérum Réparateur Nuit</p>
+                <h1>Hydra-Lumière<br><em>Il Segreto della Luminosità Notturna</em></h1>
+                <p class="hero-description">Siero notte rigenerante con Idrossitirosolo estratto da foglie d'olivo pugliese. Un concentrato di bioattivi mediterranei che lavora durante la notte per rigenerare, idratare e illuminare la pelle.</p>
+                <div class="hero-cta">
+                    <a href="#documentation" class="btn btn-primary">Scopri la Formula</a>
+                    <a href="#download" class="btn btn-secondary">Scarica PIF</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="./images/hydra-lumiere-serum.jpg" alt="Hydra-Lumière Sérum Nuit - Afrodite Natura">
+                <div class="hero-badge">
+                    <span class="number">€89</span>
+                    <span class="label">30ml</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="compliance-banner">
+        <div class="compliance-badges">
+            <div class="compliance-badge"><span class="icon">✓</span> Reg. (EC) 1223/2009</div>
+            <div class="compliance-badge"><span class="icon">✓</span> MoS 120</div>
+            <div class="compliance-badge"><span class="icon">✓</span> Audit Ready 4.6/5.0</div>
+            <div class="compliance-badge"><span class="icon">✓</span> ISO 22716 GMP</div>
+            <div class="compliance-badge"><span class="icon">✓</span> Produzione Q1 2026</div>
+        </div>
+    </div>
+
+    <section class="section section-white" id="product">
+        <div class="section-header">
+            <p class="section-label">I Benefici</p>
+            <h2>Perché Hydra-Lumière È Unico</h2>
+            <p>Una formula sinergica che unisce la tradizione botanica mediterranea alla scienza cosmetica avanzata. Bioattivi pugliesi per una bellezza autentica.</p>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="card-icon">💧</div>
+                <h3>Idratazione Profonda</h3>
+                <p>Acido Ialuronico multi-peso molecolare per un'idratazione completa e duratura a tutti i livelli dell'epidermide.</p>
+            </div>
+            <div class="product-card">
+                <div class="card-icon">✨</div>
+                <h3>Luminosità +32%</h3>
+                <p>Incremento significativo della luminosità cutanea dopo 4 settimane di utilizzo notturno.</p>
+            </div>
+            <div class="product-card">
+                <div class="card-icon">🌿</div>
+                <h3>Idrossitirosolo Pugliese</h3>
+                <p>Potente antiossidante estratto da foglie d'olivo. Economia circolare e sostenibilità dalla terra pugliese.</p>
+            </div>
+            <div class="product-card">
+                <div class="card-icon">🔬</div>
+                <h3>Formula Avanzata</h3>
+                <p>Sistema Carbomer + Xanthan Gum per una texture setosa che si fonde con la pelle senza residui.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+        <div class="section-header">
+            <p class="section-label">Il Prodotto</p>
+            <h2>Design & Packaging</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item large">
+                <img src="./images/hydra-lumiere-serum.jpg" alt="Hydra-Lumière Sérum - Flacone">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/packaging-box.jpg" alt="Packaging Afrodite Natura">
+            </div>
+            <div class="gallery-item">
+                <img src="./images/olivo-puglia.jpg" alt="Ulivo Pugliese - Fonte Idrossitirosolo">
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-ivory" id="clinical">
+        <div class="section-header">
+            <p class="section-label">Dati Clinici</p>
+            <h2>Efficacia Scientificamente Dimostrata</h2>
+            <p>Risultati da studi clinici controllati su 50 volontari dopo 28 giorni di applicazione.</p>
+        </div>
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <div class="metric-value">+32%</div>
+                <div class="metric-label">Luminosità</div>
+                <div class="metric-sublabel">Colorimetria L*</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">+28%</div>
+                <div class="metric-label">Levigatezza</div>
+                <div class="metric-sublabel">Profilometria Ra</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">-18%</div>
+                <div class="metric-label">TEWL</div>
+                <div class="metric-sublabel">Perdita Acqua</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">120</div>
+                <div class="metric-label">MoS</div>
+                <div class="metric-sublabel">Margine Sicurezza</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-white" id="documentation">
+        <div class="section-header">
+            <p class="section-label">Hub Documentale</p>
+            <h2>Documentazione Completa</h2>
+            <p>Accesso diretto a tutti i documenti regolatori, tecnici e di marketing per audit e compliance.</p>
+        </div>
+        <div class="tabs-container">
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="regulatory">Regolatorio</button>
+                <button class="tab-btn" data-tab="technical">Tecnico</button>
+                <button class="tab-btn" data-tab="clinical-docs">Clinico</button>
+                <button class="tab-btn" data-tab="marketing">Marketing</button>
+                <button class="tab-btn" data-tab="sustainability">Sostenibilità</button>
+            </div>
+            <div class="tab-content active" id="regulatory">
+                <div class="doc-list">
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">📋</div>
+                            <div class="doc-details">
+                                <h4>PIF UNICO – Carbomer + Xanthan <span class="doc-badge badge-critical">CRITICAL</span></h4>
+                                <span>Product Information File completo Reg. (EC) 1223/2009</span>
+                            </div>
+                        </div>
+                        <a href="./docs/PIF_UNICO_REV1.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">🔍</div>
+                            <div class="doc-details">
+                                <h4>Rapporto Esperti Esterni <span class="doc-badge badge-critical">CRITICAL</span></h4>
+                                <span>Valutazione indipendente conformità regolatoria</span>
+                            </div>
+                        </div>
+                        <a href="./docs/Rapporto_Esperti_Esterni.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">✅</div>
+                            <div class="doc-details">
+                                <h4>CPSR – Safety Report <span class="doc-badge badge-rev1">REV1</span></h4>
+                                <span>Valutazione sicurezza con MoS 120</span>
+                            </div>
+                        </div>
+                        <a href="./docs/CPSR_REV1.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content" id="technical">
+                <div class="doc-list">
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">🧪</div>
+                            <div class="doc-details">
+                                <h4>Rapporto Tecnico <span class="doc-badge badge-rev1">REV1</span></h4>
+                                <span>Formula, processo produttivo e stabilità</span>
+                            </div>
+                        </div>
+                        <a href="./docs/Rapporto_Tecnico_REV1.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">📊</div>
+                            <div class="doc-details">
+                                <h4>Specifica Materie Prime</h4>
+                                <span>CoA, MSDS e specifiche ingredienti</span>
+                            </div>
+                        </div>
+                        <a href="./docs/Materie_Prime_Specs.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">⚗️</div>
+                            <div class="doc-details">
+                                <h4>Report Stabilità 6 Mesi</h4>
+                                <span>Test accelerati e tempo reale</span>
+                            </div>
+                        </div>
+                        <a href="./docs/Stabilita_6M.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content" id="clinical-docs">
+                <div class="doc-list">
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">📈</div>
+                            <div class="doc-details">
+                                <h4>Studio Clinico Efficacia <span class="doc-badge badge-rev1">REV1</span></h4>
+                                <span>Studio controllato 50 soggetti – 28 giorni</span>
+                            </div>
+                        </div>
+                        <a href="./docs/Studio_Clinico_REV1.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">🔬</div>
+                            <div class="doc-details">
+                                <h4>Test Dermatologici</h4>
+                                <span>Patch test, HRIPT e tollerabilità</span>
+                            </div>
+                        </div>
+                        <a href="./docs/Test_Dermatologici.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content" id="marketing">
+                <div class="doc-list">
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">📣</div>
+                            <div class="doc-details">
+                                <h4>Dossier Marketing <span class="doc-badge badge-rev1">REV1</span></h4>
+                                <span>Positioning, claims e strategia</span>
+                            </div>
+                        </div>
+                        <a href="./docs/Marketing_Dossier_REV1.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">🎨</div>
+                            <div class="doc-details">
+                                <h4>Brand Guidelines</h4>
+                                <span>Logo, colori, tipografia</span>
+                            </div>
+                        </div>
+                        <a href="./docs/Brand_Guidelines.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-content" id="sustainability">
+                <div class="doc-list">
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">🌱</div>
+                            <div class="doc-details">
+                                <h4>LCA Report – Life Cycle Assessment</h4>
+                                <span>Analisi ciclo di vita ISO 14040/14044</span>
+                            </div>
+                        </div>
+                        <a href="./docs/LCA_Report.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                    <div class="doc-item">
+                        <div class="doc-info">
+                            <div class="doc-icon">♻️</div>
+                            <div class="doc-details">
+                                <h4>Circular Economy Statement</h4>
+                                <span>Valorizzazione scarti oleari pugliesi</span>
+                            </div>
+                        </div>
+                        <a href="./docs/Circular_Economy.pdf" class="doc-link">📥 Scarica</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-ivory" id="faq">
+        <div class="section-header">
+            <p class="section-label">Domande Frequenti</p>
+            <h2>FAQ – Audit & Compliance</h2>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question"><span>Qual è il Margine di Sicurezza (MoS)?</span><span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-content">Il MoS è 120, superiore al target minimo di 100, garantendo ampio margine di sicurezza per l'uso quotidiano anche su pelli sensibili.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><span>Il prodotto è conforme al Reg. (EC) 1223/2009?</span><span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-content">Sì, Hydra-Lumière è pienamente conforme con PIF completo, CPSR e specifiche GMP ISO 22716.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><span>Perché Carbomer + Xanthan Gum insieme?</span><span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-content">Il sistema duale offre vantaggi sinergici: Carbomer per corpo e trasparenza, Xanthan per stabilità e sensorialità naturale.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><span>Da dove proviene l'Idrossitirosolo?</span><span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-content">L'Idrossitirosolo è estratto dalle foglie d'olivo della Puglia, in un'ottica di economia circolare e valorizzazione degli scarti della filiera olearia locale.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><span>Qual è il pH del prodotto?</span><span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-content">Il pH è calibrato a 4.2–4.5, ottimale per compatibilità cutanea e stabilità degli attivi.</div></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><span>Dove viene prodotto?</span><span class="faq-icon">+</span></button>
+                <div class="faq-answer"><div class="faq-answer-content">Produzione in Italia, stabilimento certificato GMP ISO 22716 in Puglia. Lancio previsto Q1 2026.</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="download">
+        <div class="section-header">
+            <p class="section-label">Accesso Rapido</p>
+            <h2>Download Documenti Chiave</h2>
+            <p>Scarica i documenti essenziali per audit, compliance e partnership.</p>
+        </div>
+        <div class="download-grid">
+            <div class="download-card">
+                <h4>📋 PIF Completo</h4>
+                <p>Product Information File con CPSR</p>
+                <a href="./docs/PIF_UNICO_REV1.pdf" class="btn">Scarica PDF</a>
+            </div>
+            <div class="download-card">
+                <h4>🔍 Audit Report</h4>
+                <p>Rapporto esperti esterni</p>
+                <a href="./docs/Rapporto_Esperti_Esterni.pdf" class="btn">Scarica PDF</a>
+            </div>
+            <div class="download-card">
+                <h4>📊 Report Esecutivo</h4>
+                <p>Sintesi per investitori</p>
+                <a href="./docs/Report_Esecutivo_REV1.pdf" class="btn">Scarica PDF</a>
+            </div>
+            <div class="download-card">
+                <h4>🧪 Dossier Tecnico</h4>
+                <p>Formula e stabilità</p>
+                <a href="./docs/Rapporto_Tecnico_REV1.pdf" class="btn">Scarica PDF</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="./images/logo-afrodite-natura.jpg" alt="Afrodite Natura">
+                <p>Cosmesi Botanica Italiana. Bioattivi mediterranei dalla Puglia per una bellezza autentica e sostenibile.</p>
+                <div class="partner-logos">
+                    <img src="./images/logo-bioact-puglia.jpg" alt="Bioact Puglia">
+                </div>
+                <div class="footer-social">
+                    <a href="#">IG</a>
+                    <a href="#">LI</a>
+                    <a href="#">FB</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Prodotti</h4>
+                <ul>
+                    <li><a href="#">Hydra-Lumière</a></li>
+                    <li><a href="#">Sinergia Rigenerante</a></li>
+                    <li><a href="#">EcoSerum</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Azienda</h4>
+                <ul>
+                    <li><a href="#">Chi Siamo</a></li>
+                    <li><a href="#">Sostenibilità</a></li>
+                    <li><a href="#">R&D Lab Puglia</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contatti</h4>
+                <ul>
+                    <li><a href="mailto:info@afrodite-natura.it">info@afrodite-natura.it</a></li>
+                    <li><a href="mailto:dossier@afrodite-natura.it">dossier@afrodite-natura.it</a></li>
+                    <li><a href="#">Puglia, Italia</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Afrodite Natura S.r.l. – Tutti i diritti riservati</p>
+        </div>
+    </footer>
+
+    <script>
+        // Tabs
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+                btn.classList.add('active');
+                document.getElementById(btn.dataset.tab).classList.add('active');
+            });
+        });
+        // FAQ
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.querySelector('.faq-question').addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'});
+            });
+        });
+    </script>
+</body>
+</html>
