@@ -4,6 +4,33 @@ Ti guiderò passo-passo per creare il repository GitHub e deployare la landing p
 
 ---
 
+## **⚠️ IMPORTANTE: HTML STATICO vs JEKYLL**
+
+### **Il tuo sito usa HTML statico (NON Jekyll)**
+
+Il tuo sito **Hydra-Lumière** è già configurato come **sito HTML statico puro**, che è perfetto per:
+
+- ✅ Landing page singola con contenuto fisso
+- ✅ Massima velocità di caricamento
+- ✅ Nessuna dipendenza o build process
+- ✅ Facile manutenzione e modifica diretta dell'HTML
+
+**Non hai bisogno di Jekyll** per questo progetto. GitHub Pages supporta nativamente sia:
+- **Siti HTML statici** (come il tuo) - funzionano immediatamente
+- **Siti Jekyll** - richiedono configurazione aggiuntiva (`_config.yml`, `_posts/`, etc.)
+
+### **Quando considerare Jekyll?**
+
+Considera Jekyll solo se in futuro vorrai:
+- Blog con post multipli
+- Template riutilizzabili per più pagine
+- Sistema di categorie/tag automatico
+- Generazione automatica di navigazione
+
+**Per ora, il tuo HTML statico è la scelta migliore!** 🚀
+
+---
+
 ## **STEP 1: PREPARAZIONE LOCALE**
 
 ### **1.1 Crea la cartella del progetto sul tuo computer**
@@ -275,6 +302,39 @@ git push
 
 ---
 
+## **STEP 8.5: AGGIUNGERE ALTRE PAGINE HTML (OPZIONALE)**
+
+Se in futuro vuoi aggiungere altre pagine al tuo sito (es. `contatti.html`, `storia.html`), puoi farlo facilmente **senza Jekyll**:
+
+### **Metodo 1: Aggiungi file HTML semplici**
+
+1. Crea un nuovo file HTML nella root (es. `contatti.html`)
+2. Copia la struttura base da `index.html` e modifica il contenuto
+3. Aggiungi link nella navbar di `index.html`:
+
+```html
+<li><a href="./contatti.html">Contatti</a></li>
+```
+
+4. Commit e push:
+
+```bash
+git add contatti.html index.html
+git commit -m "Add contacts page"
+git push
+```
+
+### **Metodo 2: Se vuoi usare Jekyll in futuro**
+
+Se in futuro decidi di passare a Jekyll per gestire molte pagine/blog, puoi:
+1. Aggiungere `_config.yml` nella root
+2. Creare directory `_posts/` per i post del blog
+3. Convertire `index.html` in `index.md` con frontmatter YAML
+
+**Ma per ora, HTML statico è perfetto!** ✨
+
+---
+
 ## **STEP 9: MANTIENI IL REPOSITORY AGGIORNATO**
 
 ### **9.1 Ogni volta che apporti modifiche:**
@@ -377,6 +437,23 @@ Poi modifica l'HTML:
 <img src="./images/hydra-lumiere-serum.jpg" alt="...">
 ```
 
+### **Problema: GitHub Pages cerca di processare con Jekyll (non necessario)**
+
+**Soluzione:**
+
+Se GitHub Pages tenta di processare il tuo sito con Jekyll (cosa non necessaria per HTML statico), puoi disabilitare Jekyll creando un file `.nojekyll` nella root:
+
+```bash
+# Crea file .nojekyll nella root del repository
+touch .nojekyll
+
+git add .nojekyll
+git commit -m "Disable Jekyll processing for static HTML site"
+git push
+```
+
+**Nota:** In realtà, GitHub Pages riconosce automaticamente i siti HTML statici, quindi questo file è opzionale. Ma se noti problemi di rendering, aggiungilo per sicurezza.
+
 ---
 
 ## **STEP 11: ANALYTICS (OPZIONALE)**
@@ -445,6 +522,7 @@ afrodite-natura-hydra-lumiere/
 ├── index.html                          # Landing page principale
 ├── README.md                           # Documentazione repository
 ├── .gitignore                          # File da ignorare
+├── .nojekyll                           # (Opzionale) Disabilita Jekyll per HTML statico
 ├── DEPLOY_INSTRUCTIONS.md              # Questa guida
 ├── docs/                               # (Opzionale) PDF files
 │   ├── PIF_UNICO_Carbomer_Xanthan_REV1.pdf
@@ -456,6 +534,8 @@ afrodite-natura-hydra-lumiere/
     ├── packaging-main.jpg
     └── logo-afrodite-natura.png
 ```
+
+**Nota:** Il file `.nojekyll` è opzionale. GitHub Pages riconosce automaticamente i siti HTML statici, ma puoi aggiungerlo per sicurezza se noti problemi.
 
 ---
 
